@@ -1,5 +1,8 @@
 import os
+from dotenv import load_dotenv
 import logging
+
+load_dotenv()
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "YOUR_TELEGRAM_BOT_TOKEN")
 TMDB_API_KEY   = os.getenv("TMDB_API_KEY",   "YOUR_TMDB_API_KEY")

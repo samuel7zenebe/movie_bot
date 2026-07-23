@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import ContextTypes
-from moviebot.tmdb.client import get_trending, get_popular, get_top_rated, get_upcoming
-from moviebot.utils.formatters import build_search_results, build_upcoming_list
-from moviebot.config import log
+from tmdb.client import get_trending, get_popular, get_top_rated, get_upcoming
+from utils.formatters import build_search_results, build_upcoming_list
+from config import log
 
 
 async def cmd_search(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
@@ -13,7 +13,7 @@ async def cmd_search(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
             parse_mode="Markdown",
         )
         return
-    from moviebot.handlers.core import do_movie_search
+    from handlers.core import do_movie_search
     await do_movie_search(update, ctx, query)
 
 

@@ -5,21 +5,21 @@ from telegram.ext import (
     CallbackQueryHandler,
     filters,
 )
-from moviebot.config import TELEGRAM_TOKEN, TMDB_API_KEY, log
-from moviebot.handlers.core import (
+from config import TELEGRAM_TOKEN, TMDB_API_KEY, log
+from handlers.core import (
     cmd_start,
     cmd_help,
     cmd_genres,
     handle_text,
 )
-from moviebot.handlers.discovery import (
+from handlers.discovery import (
     cmd_search,
     cmd_trending,
     cmd_popular,
     cmd_top,
     cmd_upcoming,
 )
-from moviebot.handlers.callbacks import handle_callback
+from handlers.callbacks import handle_callback
 
 
 def create_app():

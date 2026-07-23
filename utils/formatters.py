@@ -1,5 +1,5 @@
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup
-from moviebot.config import GENRES, TMDB_IMG
+from config import GENRES, TMDB_IMG
 
 
 def format_runtime(minutes: int) -> str:

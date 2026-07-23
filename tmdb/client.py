@@ -1,5 +1,5 @@
 import requests
-from moviebot.config import TMDB_BASE, TMDB_API_KEY
+from config import TMDB_BASE, TMDB_API_KEY
 
 
 def tmdb_get(endpoint: str, **params) -> dict:

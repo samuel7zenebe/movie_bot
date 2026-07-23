@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import ContextTypes
-from moviebot.tmdb.client import get_movies_by_genre
-from moviebot.utils.formatters import build_search_results, build_genre_menu
-from moviebot.config import GENRES, log
+from tmdb.client import get_movies_by_genre
+from utils.formatters import build_search_results, build_genre_menu
+from config import GENRES, log
 
 
 async def genre_browse_callback(update: Update, ctx: ContextTypes.DEFAULT_TYPE):

@@ -1,7 +1,7 @@
 from telegram import Update
 from telegram.ext import ContextTypes
-from moviebot.handlers.genres import genre_browse_callback
-from moviebot.handlers.movie_detail import show_movie_detail
+from handlers.genres import genre_browse_callback
+from handlers.movie_detail import show_movie_detail
 
 
 async def handle_callback(update: Update, ctx: ContextTypes.DEFAULT_TYPE):

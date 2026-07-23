@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import ContextTypes
-from moviebot.tmdb.client import get_movie_details
-from moviebot.utils.formatters import build_movie_card
-from moviebot.config import TMDB_IMG, log
+from tmdb.client import get_movie_details
+from utils.formatters import build_movie_card
+from config import TMDB_IMG, log
 
 
 async def show_movie_detail(update: Update, ctx: ContextTypes.DEFAULT_TYPE, movie_id: int):

@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import ContextTypes
-from moviebot.tmdb.client import search_movies
-from moviebot.utils.formatters import build_search_results
-from moviebot.config import log
+from tmdb.client import search_movies
+from utils.formatters import build_search_results
+from config import log
 
 
 async def cmd_start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
@@ -41,7 +41,7 @@ async def cmd_help(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
 
 
 async def cmd_genres(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
-    from moviebot.utils.formatters import build_genre_menu
+    from utils.formatters import build_genre_menu
     keyboard = build_genre_menu()
     await update.message.reply_text(
         "🎭 *Browse by Genre*\n\nPick a genre to explore movies:",
